@@ -1,0 +1,77 @@
+================================================================
+Amazon Custom 面板粘贴板 —— 每个框里的内容整段复制，直接粘贴
+配面板时把这个文件和浏览器并排摆，逐块 copy-paste
+================================================================
+
+【选项块标题】（"CHOOSE YOUR DESIGN" 改名用）
+----------------
+Choose Your Design
+----------------
+
+【设计行1 · 选项名称】
+----------------
+Classic Tan
+----------------
+
+【设计行2 · 选项名称】
+----------------
+Midnight Welcome
+----------------
+
+【设计行3 · 选项名称】
+----------------
+Sage Pet Welcome
+----------------
+
+【文字字段1 · 标签 Label】
+----------------
+Family or Last Name
+----------------
+
+【文字字段1 · 买家指引 Instructions】
+----------------
+Type the name exactly as you want it printed — example: The Andersons. We print exactly what you enter, including capitalization and spelling.
+----------------
+
+【文字字段2 · 标签 Label】
+----------------
+Established Year or Date
+----------------
+
+【文字字段2 · 买家指引 Instructions】
+----------------
+Optional. Type it exactly, example: EST. 2026. Leave blank if you don't want this line.
+----------------
+
+【字符上限】
+字段1: 24     字段2: 16
+
+【文字颜色】（看清编辑器是按设计独立还是全局，规则见操作单第4步）
+family/tan 底用: #2B231B
+welcome 深灰底用: #EDE7D6
+pet 灰绿底用: #F5F1E2
+全局只能选一个时用: #EDE7D6
+
+【文字位置】（整图高度百分比，配合位置参照图肉眼对齐）
+名字行垂直中心: 51.1%   区域宽约 65%
+est行垂直中心: 61.6%    区域宽约 25%
+
+【模板保存名】（Generate template 时填）
+----------------
+doormat-3design-v1
+----------------
+
+【图片文件 · 本地路径】（上传对话框里直接浏览到这个文件夹）
+F:\devin test\amazon_custom_doormat\output\customizer_assets
+
+  设计行1 Classic Tan:
+    缩略图 = thumb_family.png
+    预览图 = preview_base_family.png
+  设计行2 Midnight Welcome:
+    缩略图 = thumb_welcome.png
+    预览图 = preview_base_welcome.png
+  设计行3 Sage Pet Welcome:
+    缩略图 = thumb_pet.png
+    预览图 = preview_base_pet.png
+
+================================================================
